@@ -50,9 +50,6 @@ def chat_completion(request: ChatCompletionRequest):
             detail="Supported providers: auto, gemini, groq, openai"
         )
 
-    if provider == "auto":
-        provider = "gemini"
-
     try:
         response, provider_name, model_name = route_request(
             provider,
