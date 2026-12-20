@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+.pytest_cache/
+.vscode/
+
+AI-MLpytest-temp/
+
+monitoring_logs.csv
